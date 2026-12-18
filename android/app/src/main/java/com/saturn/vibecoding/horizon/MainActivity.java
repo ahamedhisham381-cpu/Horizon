@@ -40,11 +40,18 @@ public class MainActivity extends AppCompatActivity {
                 }
 
                 Uri uri = result.getData().getData();
-                final int takeFlags = result.getData().getFlags()
-                        & (Intent.FLAG_GRANT_READ_URI_PERMISSION
-                        | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
+                int sourceFlags = result.getData().getFlags();
+                int takeFlags = 0;
+                if ((sourceFlags & Intent.FLAG_GRANT_READ_URI_PERMISSION) != 0) {
+                    takeFlags |= Intent.FLAG_GRANT_READ_URI_PERMISSION;
+                }
+                if ((sourceFlags & Intent.FLAG_GRANT_WRITE_URI_PERMISSION) != 0) {
+                    takeFlags |= Intent.FLAG_GRANT_WRITE_URI_PERMISSION;
+                }
                 try {
-                    getContentResolver().takePersistableUriPermission(uri, takeFlags);
+                    if (takeFlags != 0) {
+                        getContentResolver().takePersistableUriPermission(uri, takeFlags);
+                    }
                 } catch (SecurityException ignored) {
                     // The selected provider may not support persisted permissions.
                 }

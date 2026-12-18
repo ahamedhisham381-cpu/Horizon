@@ -82,6 +82,28 @@ All game files must be obtained legally.
 
 Early development.
 
+## Android launcher
+
+The native Android project is in `android/`. It includes:
+
+- A Material dashboard for the original 2012 `Forza Horizon`
+- Android Storage Access Framework game-file selection
+- Emulator-app discovery and selection
+- Persisted selections and launch controls
+- Original 2012 artwork bundled as app resources
+
+Build from the repository:
+
+```sh
+cd android
+./gradlew assembleDebug
+```
+
+The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
+Set `ANDROID_HOME` or `android/local.properties` to an installed Android SDK.
+
+Horizon is a launcher and does not include, download, or distribute game files or emulator binaries.
+
 **Saturn Vibecoding®,All rights reserved to their respectful owners**
 
 *Forza Horizon is the property of Playground studios.*
