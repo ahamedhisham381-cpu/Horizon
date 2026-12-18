@@ -83,4 +83,6 @@ All game files must be obtained legally.
 
 Early development.
 
-**Horizon — Your road, your rules.**
+**Saturn Vibecoding®,All rights reserved to their respectful owners**
+*Forza Horizon is the property of Playground studios.*
+*The Xbox 360 is a product developed by Microsoft® Corporation.*
