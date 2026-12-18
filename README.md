@@ -104,6 +104,12 @@ Set `ANDROID_HOME` or `android/local.properties` to an installed Android SDK.
 
 Horizon is a launcher and does not include, download, or distribute game files or emulator binaries.
 
+## Tablet compatibility
+
+The native interface is designed for landscape and portrait tablets, including the Huawei MatePad T8
+(Android 10, 3 GB RAM). It uses hardware acceleration, compact resources, and a low-memory-first layout.
+Actual emulator compatibility depends on the emulator app installed on the device.
+
 **Saturn Vibecoding®,All rights reserved to their respectful owners**
 
 *Forza Horizon is the property of Playground studios.*
