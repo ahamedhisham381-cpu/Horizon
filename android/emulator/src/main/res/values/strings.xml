@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Horizon Emulator Core</string>
+    <string name="core_preview">Core preview</string>
+    <string name="core_status">Emulation core: not implemented</string>
+    <string name="core_description">This build contains the emulator project shell only. A real Xbox 360 CPU, GPU, kernel, and audio implementation is required before games can run.</string>
+    <string name="select_game">Select game file</string>
+    <string name="no_game">No game file selected</string>
+    <string name="honest_limit">No compatibility claim · development scaffold</string>
+</resources>

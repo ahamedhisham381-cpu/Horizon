@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Horizon"
-include(":app")
+include(":app", ":emulator")
