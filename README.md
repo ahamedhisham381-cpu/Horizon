@@ -39,8 +39,7 @@ Horizon is designed to be fast and efficient for all devices.
 
 1. Android device.
 2. Horizon APK.
-3. Compatible Xbox 360 emulator.
-4. Legally obtained Forza Horizon game files.
+3. Legally obtained Forza Horizon game files.
 
 Horizon does not distribute games, firmware or emulator binaries.
 
