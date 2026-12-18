@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.HorizonEmulator" parent="Theme.Material3.Dark.NoActionBar">
-        <item name="android:windowLightStatusBar">false</item>
-        <item name="android:statusBarColor">#090B10</item>
-        <item name="android:navigationBarColor">#090B10</item>
-        <item name="colorPrimary">#F9DB24</item>
-    </style>
-</resources>
